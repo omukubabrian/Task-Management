@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Management</title>
+    <link rel="stylesheet" href="manage.css">
+</head>
+<body>
+
+    <div class="inputfields">
+        <input type="text" id="taskinput" placeholder="Enter task">
+        <button onclick="addtask()">Add Task</button>
+        <button onclick="displayCompletedTasks()">Completed tasks</button>
+        <button onclick="displayPendingTasks()">Pending tasks</button>
+    </div>
+
+    <!-- Task list container -->
+    <div id="taskList"></div>
+
+   
+    <script src="manage.js"></script>
+</body>
+</html>

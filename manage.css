@@ -1,0 +1,135 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: white;
+    color:grey;
+    line-height: 1.6;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Input fields container */
+.inputfields {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+#taskinput {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 250px;
+    outline: none;
+}
+
+#taskinput:focus {
+    border-color: blue;
+}
+
+button {
+    padding: 10px 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+button:first-of-type {
+    background-color: green;
+    color: white;
+}
+
+button:nth-of-type(2) {
+    background-color: blue;
+    color: white;
+}
+
+button:nth-of-type(3) {
+    background-color: yellow;
+    color: black;
+}
+
+
+#taskList {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+#taskList > div {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#taskList h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+#taskList p {
+    font-size: 14px;
+    color: #666;
+}
+
+#taskList button {
+    align-self: flex-start;
+    margin-right: 10px;
+}
+
+#taskList button:first-of-type {
+    background-color: #28a745;
+    color: white;
+}
+
+#taskList button:nth-of-type(2) {
+    background-color: #dc3545;
+    color: white;
+}
+
+
+@media (max-width: 600px) {
+    .inputfields {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #taskinput {
+        width: 100%;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    #taskList > div {
+        padding: 10px;
+    }
+}
